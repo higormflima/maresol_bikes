@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://higormflima.github.io/maresol_bikes/sitemap.xml

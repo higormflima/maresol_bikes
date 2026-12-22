@@ -1,0 +1,52 @@
+{
+  "name": "Mar e Sol Aluguel de Bicicletas",
+  "shortName": "Mar e Sol",
+  "description": "Aluguel de bicicletas praianas para adultos e crianças em Caraguatatuba, com entrega e retirada gratuitas na cidade.",
+  "city": "Caraguatatuba",
+  "state": "SP",
+  "address": {
+    "street": "Av. Prudente de Moraes, 650",
+    "district": "Poiares",
+    "city": "Caraguatatuba",
+    "state": "SP",
+    "postalCode": "11673-200",
+    "country": "Brasil",
+    "full": "Av. Prudente de Moraes, 650 – Poiares, Caraguatatuba – SP, CEP 11673-200"
+  },
+  "hours": {
+    "short": "Todos os dias, das 9h às 21h",
+    "details": "Segunda a domingo, inclusive feriados"
+  },
+  "contact": {
+    "display": "(12) 99255-3130",
+    "phone": "+55 12 99255-3130",
+    "whatsappNumber": "5512992553130",
+    "message": "Olá! Gostaria de informações sobre o aluguel de bicicletas da Mar e Sol."
+  },
+  "links": {
+    "maps": "https://maps.app.goo.gl/8NzxAHMWkxd5cL1u5?g_st=ic"
+  },
+  "pricing": {
+    "amount": "45",
+    "currency": "R$",
+    "unit": "por bicicleta, por diária",
+    "model": "Aluguel somente por diária"
+  },
+  "bikes": [
+    {
+      "title": "Praiana adulto",
+      "description": "A bicicleta ideal para passear pela orla e conhecer Caraguatatuba sem pressa.",
+      "badge": "Adultos"
+    },
+    {
+      "title": "Bicicleta infantil",
+      "description": "Bicicletas infantis aro 24 para as crianças aproveitarem o passeio em família.",
+      "badge": "Aro 24"
+    }
+  ],
+  "facts": [
+    "Empresa familiar",
+    "3 anos de atividade",
+    "Entrega e retirada gratuitas em Caraguatatuba"
+  ]
+}
