@@ -1,7 +1,7 @@
 {
   "name": "Mar e Sol Aluguel de Bicicletas",
   "shortName": "Mar e Sol",
-  "description": "Aluguel de bicicletas praianas para adultos e crianças em Caraguatatuba, com entrega e retirada gratuitas na cidade.",
+  "description": "Aluguel de bicicletas em Caraguatatuba por R$ 45/dia. Bikes praianas adulto e infantil com entrega e retirada grátis em toda a cidade. Reserve pelo WhatsApp.",
   "city": "Caraguatatuba",
   "state": "SP",
   "address": {
@@ -15,7 +15,9 @@
   },
   "hours": {
     "short": "Todos os dias, das 9h às 21h",
-    "details": "Segunda a domingo, inclusive feriados"
+    "details": "Segunda a domingo, inclusive feriados",
+    "opens": "09:00",
+    "closes": "21:00"
   },
   "contact": {
     "display": "(12) 99255-3130",
@@ -48,5 +50,52 @@
     "Empresa familiar",
     "3 anos de atividade",
     "Entrega e retirada gratuitas em Caraguatatuba"
+  ],
+  "serviceArea": {
+    "summary": "Todos os bairros de Caraguatatuba",
+    "neighborhoods": [
+      "Centro",
+      "Indaiá",
+      "Martim de Sá",
+      "Prainha",
+      "Sumaré",
+      "Jardim Aruan",
+      "Poiares",
+      "Porto Novo",
+      "Morro do Algodão",
+      "Massaguaçu",
+      "Cocanha",
+      "Tabatinga"
+    ]
+  },
+  "faq": [
+    {
+      "question": "Quanto custa alugar uma bicicleta em Caraguatatuba?",
+      "answer": "O aluguel custa R$ 45 por bicicleta, por diária, tanto para a bike praiana adulto quanto para a bicicleta infantil aro 24. A entrega e a retirada são gratuitas."
+    },
+    {
+      "question": "Vocês entregam a bicicleta no meu hotel ou pousada?",
+      "answer": "Sim. Entregamos e retiramos a bicicleta gratuitamente em hotéis, pousadas, casas de temporada ou no local que você escolher, em todos os bairros de Caraguatatuba."
+    },
+    {
+      "question": "Quais bairros e praias de Caraguatatuba vocês atendem?",
+      "answer": "Atendemos todos os bairros de Caraguatatuba, como Centro, Indaiá, Martim de Sá, Prainha, Sumaré, Porto Novo, Massaguaçu e Tabatinga, sempre com entrega e retirada grátis."
+    },
+    {
+      "question": "Posso alugar a bicicleta por hora?",
+      "answer": "Não. O aluguel é feito somente por diária, para você aproveitar o passeio pela orla e pela cidade sem pressa."
+    },
+    {
+      "question": "Vocês têm bicicleta infantil e cadeirinha para crianças?",
+      "answer": "Sim. Temos bicicletas infantis aro 24 e cadeirinhas infantis disponíveis. Consulte pelo WhatsApp para combinar a melhor opção para a sua família."
+    },
+    {
+      "question": "Como faço para reservar a bicicleta?",
+      "answer": "Chame a equipe pelo WhatsApp (12) 99255-3130 para consultar a disponibilidade e combinar o local e o horário da entrega. No recebimento, é assinado um contrato de responsabilidade pelo equipamento."
+    },
+    {
+      "question": "Qual é o horário de atendimento?",
+      "answer": "Atendemos todos os dias, das 9h às 21h, inclusive feriados."
+    }
   ]
 }

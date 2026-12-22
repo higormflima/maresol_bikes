@@ -73,7 +73,7 @@ h3 {
 h1 {
   max-width: 760px;
   margin-bottom: 28px;
-  font-size: clamp(2.6rem, 7vw, 5.7rem);
+  font-size: clamp(2.4rem, 6vw, 4.6rem);
   font-weight: 800;
 }
 
@@ -726,6 +726,30 @@ a:focus-visible {
   font-weight: 800;
 }
 
+.area-title {
+  margin-bottom: 14px;
+  color: var(--white);
+  font-size: 1rem;
+  letter-spacing: 0;
+}
+
+.area-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 35px;
+  padding: 0;
+  list-style: none;
+}
+
+.area-list li {
+  padding: 6px 13px;
+  border: 1px solid rgba(255, 255, 255, .25);
+  border-radius: 999px;
+  color: #d8f2fb;
+  font-size: .85rem;
+}
+
 .steps {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -928,6 +952,89 @@ a:focus-visible {
   color: var(--ink-soft);
 }
 
+.faq-grid {
+  display: grid;
+  grid-template-columns: .8fr 1.2fr;
+  align-items: start;
+  gap: 70px;
+}
+
+.faq-grid .section-heading h2 {
+  margin-bottom: 16px;
+  font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+}
+
+.faq-grid .section-heading p {
+  color: var(--ink-soft);
+}
+
+.faq-list {
+  display: grid;
+  gap: 12px;
+}
+
+.faq-item {
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--white);
+}
+
+.faq-item[open] {
+  background: var(--sky-50);
+}
+
+.faq-item summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 20px 24px;
+  cursor: pointer;
+  list-style: none;
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item summary::after {
+  flex: none;
+  color: var(--ocean-700);
+  content: '+';
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.faq-item[open] summary::after {
+  content: '−';
+}
+
+.faq-item summary:focus-visible {
+  outline: 3px solid var(--ocean-500);
+  outline-offset: 2px;
+  border-radius: var(--radius-sm);
+}
+
+.faq-item h3 {
+  margin: 0;
+  font-size: 1.05rem;
+  letter-spacing: -.01em;
+  line-height: 1.35;
+}
+
+.faq-item p {
+  margin: 0;
+  padding: 0 24px 22px;
+  color: var(--ink-soft);
+}
+
+.contact-item p .contact-item__phone {
+  color: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+}
+
 .contact-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -1057,8 +1164,13 @@ a:focus-visible {
   .hero__grid,
   .delivery-grid,
   .family-grid,
-  .contact-grid {
+  .contact-grid,
+  .faq-grid {
     grid-template-columns: 1fr;
+  }
+
+  .faq-grid {
+    gap: 30px;
   }
 
   .hero__grid {
@@ -1183,7 +1295,7 @@ a:focus-visible {
   }
 
   h1 {
-    font-size: clamp(2.55rem, 13vw, 4rem);
+    font-size: clamp(2.1rem, 10vw, 3.4rem);
   }
 
   .hero__lead {
