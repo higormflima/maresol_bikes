@@ -1,0 +1,66 @@
+MAR E SOL — MATERIAIS DE DIVULGAÇÃO
+===================================
+
+LINKS (regra importante)
+- No GOOGLE use sempre o link completo: https://higormflima.github.io/maresol_bikes/
+- Em todo o resto (Instagram, WhatsApp, impressos) use o link curto: tinyurl.com/maresolbikes
+- As artes do Google NÃO mostram o link curto, de propósito.
+
+
+1) INSTAGRAM (@mare_sol2023) — pasta "instagram"
+------------------------------------------------
+Posts do feed (formato 4:5). Sugestão: 1 post a cada 2 ou 3 dias, nesta ordem.
+
+feed-01-apresentacao.png
+  Legenda: Aluguel de bicicletas em Caraguatatuba com entrega e retirada GRÁTIS em toda a cidade! 🚲☀️ Bicicletas praianas para adultos e infantis aro 24, por R$ 45 a diária. Chame no WhatsApp (12) 99255-3130 ou acesse o link da bio.
+  #caraguatatuba #caragua #litoralnorte #aluguelbicicleta #passeiodebike
+
+feed-02-entrega-gratis.png
+  Legenda: Você escolhe o lugar, a gente leva a bicicleta! 📍 Entregamos e retiramos grátis em hotéis, pousadas, casas de temporada ou onde você combinar, em todos os bairros de Caraguatatuba.
+  #caraguatatuba #caragua #litoralnorte #aluguelbicicleta #ferias
+
+feed-03-bicicletas.png
+  Legenda: Bike praiana adulto ou infantil aro 24: as duas por R$ 45 a diária. 👨‍👩‍👧 Também temos cadeirinhas para os pequenos! Reserve pelo WhatsApp (12) 99255-3130.
+  #caraguatatuba #passeioemfamilia #aluguelbicicleta #litoralnorte
+
+feed-04-como-funciona.png
+  Legenda: Alugar sua bicicleta em Caraguatatuba é simples: escolha as bikes, chame no WhatsApp, receba onde quiser e aproveite o passeio pela orla! 🌊
+  #caraguatatuba #caragua #aluguelbicicleta #passeiodebike
+
+feed-05-empresa-familiar.png
+  Legenda: Há 3 anos a Mar e Sol é uma empresa familiar que leva a bicicleta até você para descobrir Caraguatatuba ao ar livre. 💛 Obrigado a todos que já pedalaram com a gente!
+  #caraguatatuba #empresafamiliar #litoralnorte #aluguelbicicleta
+
+Stories (formato 9:16):
+- story-01-site-no-ar.png: adicione o adesivo "Link" com tinyurl.com/maresolbikes na parte de baixo.
+- story-02-avalie-no-google.png: adicione o adesivo "Link" com o LINK DE AVALIAÇÃO do Google, onde diz "Toque no link abaixo".
+- story-03-oferta.png: pode adicionar o adesivo "Link" com tinyurl.com/maresolbikes.
+
+Capas dos destaques (destaque-*.png): no perfil, toque e segure um destaque > "Editar destaque" > "Editar capa" e escolha a imagem. Sugestão de nomes: Bikes, Preços, Entrega, Avaliações, Contato.
+
+
+2) PERFIL DA EMPRESA NO GOOGLE — pasta "google"
+-----------------------------------------------
+- logo.png: em "Editar perfil" > "Fotos" > "Logotipo".
+- capa.png: em "Fotos" > "Foto de capa". (Fotos reais da Mar e Sol ainda ajudam mais. Use esta até ter boas fotos.)
+- post-01/02/03: em "Adicionar atualização" (ou "Criar postagem"). Use 1 por semana.
+  Botão da postagem: "Ligar agora" ou "Saiba mais" com o link COMPLETO do site.
+
+  post-01-preco.png: Aluguel de bicicletas em Caraguatatuba por R$ 45 a diária, com entrega e retirada grátis em toda a cidade. Atendemos todos os dias, das 9h às 21h.
+  post-02-entrega-gratis.png: Levamos a bicicleta até você! Entrega e retirada grátis em hotéis, pousadas e casas de temporada, em todos os bairros de Caraguatatuba.
+  post-03-familia.png: Passeio em família na orla de Caraguatatuba! Bicicletas infantis aro 24 e cadeirinhas para crianças, por R$ 45 a diária.
+
+
+3) IMPRESSÃO — pasta "impressao"
+--------------------------------
+Envie para a gráfica os arquivos .pdf (os .png são só para visualizar).
+
+- Cartão de visitas: cartao-visita-frente.pdf + cartao-visita-verso.pdf
+  Tamanho final 9 x 5 cm (o arquivo tem 9,6 x 5,6 cm, já com 3 mm de sangria).
+  Sugestão: papel couchê 300 g, frente e verso colorido.
+- Flyer A5: flyer-a5.pdf
+  Tamanho final 14,8 x 21 cm (o arquivo tem 15,4 x 21,6 cm, já com 3 mm de sangria).
+  Sugestão: papel couchê 115 ou 150 g, só frente.
+
+Diga à gráfica: "o arquivo já tem 3 mm de sangria, cortar no tamanho final".
+Os QR codes levam ao WhatsApp e ao site. Teste com a câmera do celular antes de imprimir em quantidade.

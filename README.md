@@ -55,6 +55,16 @@ Não incluir quantidade de bicicletas, quantidade de cadeirinhas nem limites nã
 
 Uma futura galeria deve ser criada somente quando houver fotos autorizadas e aprovadas.
 
+## Materiais de divulgação
+
+A pasta `marketing/` guarda as artes para Instagram, Perfil da Empresa no Google e impressão (cartão de visitas e flyer A5). Ela **não** é publicada no site: o deploy envia apenas `dist/`.
+
+- `marketing/render.mjs` gera todas as artes a partir de `src/data/business.json`, com o mesmo visual do site. Use `npm run materiais` (precisa do Edge ou Chrome instalado; outro navegador pode ser indicado em `BROWSER_PATH`).
+- `marketing/imagens/` contém o resultado: PNGs para redes sociais e PDFs com 3 mm de sangria para a gráfica.
+- `marketing/qr/` contém os QR codes do site (link curto) e do WhatsApp.
+- `marketing/LEIA-ME.txt` traz as legendas e instruções de uso para os proprietários.
+- Nas artes do Google, use só o link completo do site; o link curto `tinyurl.com/maresolbikes` aparece apenas nas artes do Instagram e nos impressos.
+
 ## GitHub Pages
 
 O workflow `.github/workflows/deploy.yml` cria o site e publica `dist/` sempre que houver um push para `main`.
